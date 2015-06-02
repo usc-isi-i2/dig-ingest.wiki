@@ -1,6 +1,6 @@
-* Obtaining CCA data
+# Obtaining CCA data
 
-** Possible steps (this section can be moved to DIG-575 in due course).
+## Possible steps (this section can be moved to DIG-575 in due course).
 
 1. Data resides in ISTR ES and/or ISTR Hbase
 2. Create ES query accessing only a narrow window of ingest timestamps.  Might be from time 0 or from time an archive was ingested.  Name this ingest using timestamp (UTC?); follow what was done for the EMR HT ingests.
@@ -10,7 +10,7 @@
 6. Run the raw HTML through Brian's extractor
 7. Store the results in JSON-LINES or SEQ in HDFS
 
-** Possible open issues
+## Possible open issues
 
 1. Sorting out which things are stored in CBOR, in JSON (?) and in Hbase and how to link them
 1. Focus first on J3 (calguns, ar15, glocktalk) and then on J28
